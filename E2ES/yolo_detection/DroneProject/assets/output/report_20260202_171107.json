@@ -1,0 +1,24 @@
+{
+  "report_type": "FINAL_INVENTORY",
+  "timestamp": "2026-02-02T17:11:07.880715",
+  "inventory": [
+    {
+      "item": "BOTTLE",
+      "current": 0,
+      "required": 1,
+      "status": "CHECKING..."
+    },
+    {
+      "item": "CUP",
+      "current": 0,
+      "required": 2,
+      "status": "CHECKING..."
+    },
+    {
+      "item": "BOOK",
+      "current": 0,
+      "required": 3,
+      "status": "CHECKING..."
+    }
+  ]
+}

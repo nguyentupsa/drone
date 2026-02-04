@@ -1,0 +1,34 @@
+{
+  "report_type": "FINAL_INVENTORY",
+  "timestamp": "2026-01-15T21:37:46.085196",
+  "inventory": [
+    {
+      "item": "BOTTLE",
+      "current": 0,
+      "required": 1,
+      "status": "LOW -1"
+    },
+    {
+      "item": "CUP",
+      "current": 0,
+      "required": 2,
+      "status": "LOW -2"
+    },
+    {
+      "item": "BOOK",
+      "current": 0,
+      "required": 3,
+      "status": "LOW -3"
+    }
+  ],
+  "orders_created": 7,
+  "order_ids": [
+    "ORD-20260115213424",
+    "ORD-20260115213454",
+    "ORD-20260115213524",
+    "ORD-20260115213554",
+    "ORD-20260115213624",
+    "ORD-20260115213654",
+    "ORD-20260115213724"
+  ]
+}

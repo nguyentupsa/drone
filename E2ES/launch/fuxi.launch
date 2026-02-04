@@ -1,0 +1,18 @@
+<launch>
+  <arg name="prog_delay" default="2.0" />
+  <arg name="arm_delay" default="8.0" />
+    <include file="$(find fuxi-planner)/launch/plc_filter_rgb.launch"></include>
+    
+    <node pkg="fuxi-planner" type ="plc_point2_ccst.py" name="plc_point2_ccst" output="screen"/>
+    <node pkg="fuxi-planner" type ="global_planner_ccst.py" name="global_planner_ccst" output="screen"/>
+
+    <arg name="node_start_delay"  default="5.0" />
+<!-- DISABLED: manual click-goal navigation (no auto flight)     <node pkg="fuxi-planner" type ="program_flyonce.py" name="program_flyonce" output="screen" launch-prefix="bash -c 'sleep $(arg node_start_delay); $0 $@' "> -->
+<!-- DISABLED: manual click-goal navigation (no auto flight)     <remap from="/mavros/setpoint_raw/attitude" to="/mavros/setpoint_raw/attitude_disabled"/> -->
+<!-- DISABLED: manual click-goal navigation (no auto flight)     <remap from="mavros/setpoint_raw/attitude" to="/mavros/setpoint_raw/attitude_disabled"/> -->
+<!-- DISABLED: manual click-goal navigation (no auto flight)     <remap from="setpoint_raw/attitude" to="/mavros/setpoint_raw/attitude_disabled"/> -->
+<!-- DISABLED: manual click-goal navigation (no auto flight) </node> -->
+  <!-- DISABLED: manual click-goal navigation (no auto flight) - program_flyonce already remaps attitude topics -->
+  <!-- DISABLED: manual click-goal navigation (no auto flight) - topic_tools drop_attitude_sp -->
+<!-- DISABLED: manual click-goal navigation (no auto arm/offboard)     <node pkg="fuxi-planner" type ="arm_offboard.py" name="arm_offboard" output="screen" launch-prefix="bash -c 'sleep $(arg node_start_delay); $0 $@' "/> -->
+</launch>

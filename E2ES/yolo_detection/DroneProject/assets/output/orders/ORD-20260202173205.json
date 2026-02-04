@@ -1,0 +1,19 @@
+{
+  "order_id": "ORD-20260202173205",
+  "timestamp": "2026-02-02T17:32:05.049029",
+  "status": "SUBMITTED",
+  "items": [
+    {
+      "item": "BOTTLE",
+      "quantity": 1
+    },
+    {
+      "item": "CUP",
+      "quantity": 2
+    },
+    {
+      "item": "BOOK",
+      "quantity": 3
+    }
+  ]
+}

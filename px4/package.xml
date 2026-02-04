@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>px4</name>
+  <version>0.0.0</version>
+  <description>Wrapper package to provide $(find px4) path for PX4 SITL configs</description>
+  <maintainer email="root@example.com">root</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>catkin</buildtool_depend>
+</package>

@@ -1,0 +1,68 @@
+<?xml version="1.0" ?>
+<sdf version='1.6'>
+  <world name='default'>
+    <light name='sun' type='directional'>
+      <cast_shadows>0</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.1 0.1 0.1 1</specular>
+    </light>
+    
+    <model name='my_ground_plane'>
+      <static>1</static>
+      <link name='link'>
+        <collision name='collision'><geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry></collision>
+        <visual name='visual'><geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry><material><ambient>0.3 0.3 0.3 1</ambient></material></visual>
+      </link>
+    </model>
+    
+    <gravity>0 0 -9.8</gravity>
+    <physics name='default_physics' type='ode'>
+      <max_step_size>0.004</max_step_size>
+      <real_time_update_rate>250</real_time_update_rate>
+    </physics>
+    <scene><ambient>0.5 0.5 0.5 1</ambient><background>0.7 0.7 0.7 1</background><shadows>0</shadows></scene>
+
+    <!-- Office structure -->
+    <include><uri>model://office_small</uri><pose>0 0 0 0 0 0</pose><static>true</static></include>
+    <include><uri>model://Floor</uri><pose>0 0 0 0 0 0</pose><static>true</static></include>
+
+    <!-- Desks - 4 corners inside room -->
+    <include><uri>model://desk_brown</uri><name>desk_1</name><pose>3 3 0 0 0 0</pose><static>true</static></include>
+    <include><uri>model://desk_brown</uri><name>desk_2</name><pose>3 -3 0 0 0 0</pose><static>true</static></include>
+    <include><uri>model://desk_brown</uri><name>desk_3</name><pose>-3 3 0 0 0 3.14159</pose><static>true</static></include>
+    <include><uri>model://desk_brown</uri><name>desk_4</name><pose>-3 -3 0 0 0 3.14159</pose><static>true</static></include>
+
+    <!-- Chairs near desks -->
+    <include><uri>model://office_chair</uri><name>chair_1</name><pose>3 2.2 0 0 0 0</pose><static>true</static></include>
+    <include><uri>model://office_chair</uri><name>chair_2</name><pose>3 -2.2 0 0 0 0</pose><static>true</static></include>
+    <include><uri>model://office_chair</uri><name>chair_3</name><pose>-3 2.2 0 0 0 3.14159</pose><static>true</static></include>
+    <include><uri>model://office_chair</uri><name>chair_4</name><pose>-3 -2.2 0 0 0 3.14159</pose><static>true</static></include>
+
+    <!-- Cabinets along back wall -->
+    <include><uri>model://file_cabinet_large</uri><name>cabinet_1</name><pose>-3 4 0 0 0 1.5708</pose><static>true</static></include>
+    <include><uri>model://file_cabinet_large</uri><name>cabinet_2</name><pose>-3 -4 0 0 0 1.5708</pose><static>true</static></include>
+    <include><uri>model://file_cabinet_small</uri><name>cabinet_3</name><pose>5 0 0 0 0 -1.5708</pose><static>true</static></include>
+
+    <!-- Bookshelf along wall -->
+    <include><uri>model://bookshelf_large</uri><pose>5 -3 0 0 0 -1.5708</pose><static>true</static></include>
+
+    <!-- Sofa area - near window -->
+    <include><uri>model://sofa_set_2</uri><pose>-2 0 0 0 0 0</pose><static>true</static></include>
+    <include><uri>model://coffee_table_set_1</uri><pose>-2 -1 0 0 0 0</pose><static>true</static></include>
+
+    <!-- Drinks on desks -->
+    <include><uri>model://can_coke</uri><name>coke_1</name><pose>3.2 3.2 0.78 0 0 0</pose><static>true</static></include>
+    <include><uri>model://can_fanta</uri><name>fanta_1</name><pose>-3.2 3.2 0.78 0 0 0</pose><static>true</static></include>
+    <include><uri>model://can_pepsi</uri><name>pepsi_1</name><pose>3.2 -3.2 0.78 0 0 0</pose><static>true</static></include>
+    <include><uri>model://cup_blue</uri><pose>-3.2 -3.2 0.78 0 0 0</pose><static>true</static></include>
+
+    <!-- Plants in corners -->
+    <include><uri>model://plant_1</uri><name>plant_1</name><pose>4 4 0 0 0 0</pose><static>true</static></include>
+    <include><uri>model://plant_2</uri><name>plant_2</name><pose>-4 4 0 0 0 0</pose><static>true</static></include>
+
+    <!-- Trash bins -->
+    <include><uri>model://trash_bin</uri><name>trash_1</name><pose>4 2 0 0 0 0</pose><static>true</static></include>
+
+  </world>
+</sdf>
